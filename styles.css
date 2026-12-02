@@ -355,3 +355,5 @@ nav.main{gap:clamp(14px,1.8vw,28px)}
   .nav-cta .btn-dark{display:none}
   .nav-cta .btn{padding-left:18px;padding-right:18px}
 }
+.nav .logo{flex:0 0 auto}
+.nav .logo .logo-full{height:50px;width:auto;max-width:none;flex:none}
