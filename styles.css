@@ -345,3 +345,13 @@ footer a:hover{color:var(--teal)}
 #cookiebar .cc-yes{background:var(--teal);color:#fff}
 #cookiebar .cc-yes:hover{background:var(--teal-dark)}
 @media(max-width:560px){#cookiebar .cc-btns{width:100%}#cookiebar button{flex:1}}
+
+/* nav: geen regelafbreking, past op smallere desktops */
+nav.main > a, .has-drop > a, .nav-cta .btn{white-space:nowrap}
+nav.main{gap:clamp(14px,1.8vw,28px)}
+.nav .wrap{gap:14px}
+@media(min-width:981px) and (max-width:1320px){
+  nav.main > a, .has-drop > a{font-size:.88rem}
+  .nav-cta .btn-dark{display:none}
+  .nav-cta .btn{padding-left:18px;padding-right:18px}
+}
